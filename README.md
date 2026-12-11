@@ -64,5 +64,124 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-GoTotus Shield is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://gototus.com
+GoTotus Shield provides real‑world data services for autonomous AI agents, offering hosted Model Context Protocol (MCP) tools and high‑speed REST APIs. Their platform delivers email validation, IP intelligence, geospatial points of interest, DNS lookups, and more, all with deterministic, read‑only hints and zero‑credit‑card sign‑up. Agents can connect via MCP or REST endpoints to eliminate hallucinations and access verified ground‑truth information at scale.
+
+**Areas:** Company · AI · Data · MCP · REST
+
+## GoTotus Shield on APIs.io
+
+Everything profiled for GoTotus Shield is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/gototus-com/](https://apis.io/providers/gototus-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [GoTotus Shield API](https://apis.io/apis/gototus-com/gototus-shield-api/) — Provides data services such as email validation, IP intelligence, geospatial POI, DNS lookups, and more as documented in the reference guide.
+- [GoTotus Shield API](https://apis.io/apis/gototus-com/gototus-com-api/) — GoTotus Shield API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-11); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [DeleteRefDnsZoneZoneRecordRecordidResponse](https://apis.io/schemas/gototus-com/gototus-com-delete-ref-dns-zone-zone-record-recordid-response/)
+- [GetRefGeoPoiResponse](https://apis.io/schemas/gototus-com/gototus-com-get-ref-geo-poi-response/)
+- [PostMcpRequest](https://apis.io/schemas/gototus-com/gototus-com-post-mcp-request/)
+- [PostRefDnsZoneZoneRecordResponse](https://apis.io/schemas/gototus-com/gototus-com-post-ref-dns-zone-zone-record-response/)
+- [PostShieldSignupRequest](https://apis.io/schemas/gototus-com/gototus-com-post-shield-signup-request/)
+- [PostShieldSignupResponse](https://apis.io/schemas/gototus-com/gototus-com-post-shield-signup-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Gototus Com Context](https://apis.io/jsonld/gototus-com/gototus-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [GoTotus Shield API Rules](https://apis.io/rules/gototus-com/gototus-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [GoTotus Shield Authentication](https://apis.io/security/gototus-com/gototus-com-authentication/)
+- [GoTotus Shield Domain Security](https://apis.io/security/gototus-com/gototus-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [GoTotus Shield Plans Pricing](https://apis.io/plans/gototus-com/gototus-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://gototus.com)
+- [Documentation](https://docs.gototus.com/docs/shield/quickstart)
+- [API reference](https://docs.gototus.com/docs/reference/intro)
+- [Pricing](https://docs.gototus.com/docs/validate/email/pricing)
+- [Blog](https://gototus.com/blog)
+- [Terms of service](https://gototus.com/terms-of-service)
+- [Privacy policy](https://gototus.com/privacy-policy)
+- [GitHub](https://github.com/GoTotus)
+
+## API Evangelist rating
+
+**Kin Score 52.8** — developing · rubric 0.27.0 · scored 2026-12-11
+
+| Facet | Score |
+|---|---|
+| Discoverability | 53.6 |
+| Contract quality | 55.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 5.3 |
+| Developer ergonomics | 38.1 |
+| Access clarity | 73.2 |
+
+**Agent readiness 38.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/gototus-com/](https://apis.io/providers/gototus-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for GoTotus Shield: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/gototus-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
